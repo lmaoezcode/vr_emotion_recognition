@@ -1,0 +1,89 @@
+# Standard Python / JetBrains / ML artifacts / Unity (optional) ignores
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# VS Code (optional)
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+noxfile.py
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Runtime / logs
+logs/
+*.log
+
+# Local secrets / env files
+.env
+.env.*
+
+# ---- Common ML / data artifacts ----
+# (Keep datasets/models out of git; use DVC/Git LFS if you need them versioned.)
+data/
+datasets/
+models/
+checkpoints/
+runs/
+wandb/
+mlruns/
+tensorboard/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.tflite
+*.npz
+
+# ---- Unity (optional) ----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.user
+*.userprefs
+
